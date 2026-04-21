@@ -1,52 +1,17 @@
-Trusted Firmware-A
-==================
+# TF-A Update repo
 
-Trusted Firmware-A (TF-A) is a reference implementation of secure world software
-for `Arm A-Profile architectures`_ (Armv8-A and Armv7-A), including an Exception
-Level 3 (EL3) `Secure Monitor`_. It provides a suitable starting point for
-productization of secure world boot and runtime firmware, in either the AArch32
-or AArch64 execution states.
+Poring CDS TF-A (2.9.0) to the 2.14.1 LTS
 
-TF-A implements Arm interface standards, including:
+# TF-A 커밋 정보
 
--  `Power State Coordination Interface (PSCI)`_
--  `Trusted Board Boot Requirements CLIENT (TBBR-CLIENT)`_
--  `SMC Calling Convention`_
--  `System Control and Management Interface (SCMI)`_
--  `Software Delegated Exception Interface (SDEI)`_
+## 2.9.0 base 커밋 목록
+이후 commit 쌓았음.
 
-The code is designed to be portable and reusable across hardware platforms and
-software models that are based on the Armv8-A and Armv7-A architectures.
-
-In collaboration with interested parties, we will continue to enhance TF-A
-with reference implementations of Arm standards to benefit developers working
-with Armv7-A and Armv8-A TrustZone technology.
-
-Users are encouraged to do their own security validation, including penetration
-testing, on any secure world code derived from TF-A.
-
-More Info and Documentation
----------------------------
-
-To find out more about Trusted Firmware-A, please `view the full documentation`_
-that is available through `trustedfirmware.org`_.
-
---------------
-
-*Copyright (c) 2013-2025, Arm Limited and Contributors. All rights reserved.*
-
-.. _Armv7-A and Armv8-A: https://developer.arm.com/products/architecture/a-profile
-.. _Secure Monitor: http://www.arm.com/products/processors/technologies/trustzone/tee-smc.php
-.. _Power State Coordination Interface (PSCI): PSCI_
-.. _PSCI: https://developer.arm.com/documentation/den0022/latest
-.. _Trusted Board Boot Requirements CLIENT (TBBR-CLIENT): https://developer.arm.com/docs/den0006/latest
-.. _SMC Calling Convention: https://developer.arm.com/documentation/den0028/latest
-.. _System Control and Management Interface (SCMI): SCMI_
-.. _SCMI: https://developer.arm.com/documentation/den0056/latest
-.. _Software Delegated Exception Interface (SDEI): SDEI_
-.. _SDEI: https://developer.arm.com/documentation/den0054/latest
-.. _Arm A-Profile architectures: https://developer.arm.com/architectures/cpu-architecture/a-profile
-.. _view the full documentation: https://www.trustedfirmware.org/docs/tf-a
-.. _trustedfirmware.org: http://www.trustedfirmware.org
-
+| Short SHA | Full SHA | 제목 | Author | 날짜 |
+|---|---|---|---|---|
+| `9bb15ab` | `9bb15ab53ad2dc22323f4a90256a7fe7e7399960` | Merge changes from topic "morello/firmware-revision" into integration | Manish V Badarkhe | 2023-11-03 14:31:40 +0100 |
+| `dd532b9` | `dd532b9e1d1aba38d702cf98f37d10bea6ff30e1` | Merge changes from topic "xlnx_tsp_feat" into integration | Joanna Farley | 2023-11-03 14:29:49 +0100 |
+| `f4e64d1` | `f4e64d1f5e8277013c35dbd8e056b8071942f759` | feat(morello): add TF-A version string to NT_FW_CONFIG | Werner Lewis | 2023-08-17 12:10:06 +0100 |
+| `10fd85d` | `10fd85d8f4a8f338942616ed403a1e02a388a16f` | feat(morello): set NT_FW_CONFIG properties for MCC, PCC and SCP version | Werner Lewis | 2023-08-17 12:06:52 +0100 |
+| `93823fb` | `93823fb6ec63a2d92cc2ca55fb3a8dbb5f9e8467` | Merge "fix(rmmd): enable sme using sme_enable_per_world" into integration | Soby Mathew | 2023-11-02 19:52:22 +0100 |
 
